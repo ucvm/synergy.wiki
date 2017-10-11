@@ -5,6 +5,8 @@ Jobs are submitted to the scheduler as shell scripts using the `bsub` command.
 ```
 bsub < myjob.sh
 ```
+*Notice the `<` redirect.  `bsub` takes commands from stdin, which is why this syntax is required*
+
 Resources are requested using the bsub parameters or using 'directives' which live at the top of your script.  See the simple example below.
 ```
 #! /usr/bin/env bash
@@ -27,15 +29,17 @@ Let's walk through this example.  All bsub directives start with `#BSUB` so bsub
 * `-o test_%J.out`: file for `stdout`, `%J` is the job id
 * `-e test_%J.err`: file for `stderr`
 
-Everything else is just like a normal bash script.  If you're coming from pbs you'll notice this is very similar.
+Everything else is just like a normal bash script.  If you're coming from pbs you'll notice this is very similar.  Your environment should be preserved (i.e. `$PATH`) and all your commands will be run relative to the submit directory.
 
 
 ### Submitting an array job
 
-### Example scripts
+Advanced:  More to come
+
 
 ### Submitting jobs with snakemake
+If you have complicated pipelines (or simple ones too) [snakemake](https://snakemake.readthedocs.io/en/stable/) is a very good option to help you organize and run them.  It can automatically submit your jobs to the cluster for you and can make handling multiple samples very easy.
 
 ## Monitoring jobs
 
-### bjobs
+`bjobs` will show you your current pending and running jobs.  To see recently finished jobs use `bjobs -a`.  There are lots more options for bjobs, so have a look at the man page if you want more details.
