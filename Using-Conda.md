@@ -1,9 +1,9 @@
-I'm going to use this opportunity to give a quick tutorial on using the conda package manager as everyone will be required to start using it for managing their own software installs.  Some of you will know that I've had a system version of conda installed.  For various reasons we won't be using that any more.  These instructions supercede any previous instructions on using that version of conda.
+You should be using conda!  It's amazing!  That's all.
 
 ## Step 1: Install Miniconda (do this only once)
-These are install instruction for linux (damona) but you can install conda on Mac and Windows as well.  Full instructions are [here](https://conda.io/docs/install/quick.html#linux-miniconda-install).
+These are install instruction for linux (synergy) but you can install conda on Mac and Windows as well.  Full instructions are [here](https://conda.io/docs/install/quick.html#linux-miniconda-install).
 
-On Damona in your home directory download the installer script by typing: 
+On synergy in your home directory download the installer script by typing: 
 ```
 wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
 ```
