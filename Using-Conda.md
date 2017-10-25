@@ -28,9 +28,6 @@ Note the `.`, this is important.  Add the following line at the end of the file 
 export PATH=~/miniconda3/bin:$PATH
 ```
 
-> Note that to use conda in your pbs scripts you'll also need to add the above line to the beginning  
-> of your script.  Alternatively, you can add source ~/.bash_profile to the beginning of your pbs script. 
-
 Now log out and log back in for the changes to take effect.  Type `conda list` to test the install.  You'll see a list of things that conda has installed for you - mostly python packages.  Type `which python` to see that you now have your own python installed in your home directory.
 
 To get access to many more bioinformatic programs, including R and Bioconductor add the following channels by typing:
