@@ -33,8 +33,26 @@ Everything else is just like a normal bash script.  If you're coming from pbs yo
 
 
 ### Submitting an array job
+Jobs arrays are multiple jobs that are run in a single script. The script runs use the same command but with different inputs. The following is an example script: 
+```
+#! /usr/bin/env bash
 
-Advanced:  More to come
+#BSUB -J "test_synergy[1-10]"
+#BSUB -n 12
+#BSUB -R "span[hosts=1]"
+#BSUB -W 00:10
+#BSUB -o test_%J.out
+#BSUB -e test_%J.err
+
+sleep 10
+echo $LSB_JOBINDEX
+echo "finished with exit code $? at: `date`"
+```
+This script will run 10 times and print a number each time (numbers 1-10).
+You can use job arrays to run multiple input files through the same script by numbering your files. 
+Indicate the array indices in square brackets:
+* "[1-10]" Runs numbers 1 to 10
+* "[1,2,4-10]" Runs numbers 1, 2, and 4 to 10
 
 
 ### Submitting jobs with snakemake
