@@ -45,10 +45,10 @@ Jobs arrays are multiple jobs that are run in a single script. The script runs u
 #BSUB -e test_%J.err
 
 sleep 10
-echo $LSB_JOBINDEX
+echo $LSB_JOBINDEX >>job_indices.txt
 echo "finished with exit code $? at: `date`"
 ```
-This script will run 10 times and print a number each time (numbers 1-10).
+This script will run 10 times and add a number each time (numbers 1-10) to the file job_indices.txt.
 You can use job arrays to run multiple input files through the same script by numbering your files. 
 Indicate the array indices in square brackets:
 * "[1-10]" Runs numbers 1 to 10
