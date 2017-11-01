@@ -23,7 +23,7 @@ echo "finished with exit code $? at: `date`"
 ```
 Let's walk through this example.  All bsub directives start with `#BSUB` so bsub knows what they are.  Each of these directives can alternatively be provided at the command line but for the sake of reproduceability it is recommended that you put these inside you script.  
 * `-J test_synergy`: name of the job (optional, pick something sensible)
-* `-n 12`: number of cores (note that this is total number of cores required across all nodes, should never be more than 28 on this system)
+* `-n 12`: number of cores (note that this is total number of cores required across all nodes, should never be more than 56 on this system)
 * `-R "span[hosts=1]"`: run job on a single node (most jobs will not be able to run on multiple nodes unless you are using MPI, which you're probably not, so be sure to always include this)
 * `-W 01:00`: walltime in HH:MM (effects scheduling, pay attention to this!)
 * `-o test_%J.out`: file for `stdout`, `%J` is the job id
