@@ -64,9 +64,9 @@ If you have complicated pipelines (or simple ones too) [snakemake](https://snake
 
 #### Some useful bjobs options
 
-Include recently finished jobs: `bjobs -a` 
-Full output: `bjobs -l`
-Show all users: `bjobs -u all`
+* Include recently finished jobs: `bjobs -a` 
+* Full output: `bjobs -l`
+* Show all users: `bjobs -u all`
 
 ## Job History
 
