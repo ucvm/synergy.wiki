@@ -60,4 +60,18 @@ If you have complicated pipelines (or simple ones too) [snakemake](https://snake
 
 ## Monitoring jobs
 
-`bjobs` will show you your current pending and running jobs.  To see recently finished jobs use `bjobs -a`.  There are lots more options for bjobs, so have a look at the man page if you want more details.
+`bjobs` will show you your current pending and running jobs.  
+
+#### Some useful bjobs options
+
+Include recently finished jobs: `bjobs -a` 
+Full output: `bjobs -l`
+Show all users: `bjobs -u all`
+
+## Job History
+
+The `bhist` command can be used to get a list your previous jobs.  The most useful column in the default display is __RUN__ which shows the total run time in seconds.  Use `bhist -l` to show long format, which has loads more info and is most useful when you provide the jobid of the job you'd like to look a: `bhist -l 9999`.
+
+
+## Full Documentation
+https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0
