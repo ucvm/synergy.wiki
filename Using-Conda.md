@@ -53,7 +53,7 @@ The program should now be available on your path for you to use.
 
 The real power of conda is using environments to manage multiple versions of software and keep your analysis reproducible.    
 
-Every conda install starts with a root environment.  When you type `conda install` by default it will install into your root environment.  However, let's say you want to try this new fancy software you read about in the latest Nature paper however the developers of said software are, for some bizarre reason, still using Python 2.7 but you have Python 3.6 installed.  But the developers have made it available on conda so yeah, and you try `conda install cool_app`.  Whoa, hold the phone, what's with all those errors?!  You see you have another great piece of software you've already installed with conda but it needs Python 3.6.  No go.  What to do?  Use environments.  
+Every conda install starts with a root environment.  When you type `conda install` by default it will install into your root environment.  However, let's say you want to try this new fancy software you read about in the latest Nature paper however the developers of said software are, for some bizarre reason, still using Python 2.7 but you have Python 3.6 installed.  But the developers have made it available on conda so yay, and you try `conda install cool_app`.  Whoa, hold the phone, what's with all those errors?!  You see you have another great piece of software you've already installed with conda but it needs Python 3.6.  No go.  What to do?  Use environments.  
 
 Instead you try creating a new environment:
 ```
