@@ -54,7 +54,7 @@ Indicate the array indices in square brackets:
 * "[1-10]" Runs numbers 1 to 10
 * "[1,2,4-10]" Runs numbers 1, 2, and 4 to 10
 
-### Variables
+## Variables
 
 When your job is created, it makes some variables that you can use in your scripts.
 
