@@ -54,6 +54,19 @@ Indicate the array indices in square brackets:
 * "[1-10]" Runs numbers 1 to 10
 * "[1,2,4-10]" Runs numbers 1, 2, and 4 to 10
 
+### Variables
+
+When your job is created, it makes some variables that you can use in your scripts.
+
+* `$LSB_DJOB_NUMPROC` This is the number of cores that you are running the script with. This is set by `-n`
+* `$LSB_JOBNAME` Name of the job
+* `LSB_JOBID` Job Id
+
+Find more [here](https://www.ibm.com/support/knowledgecenter/en/SSWRJV_10.1.0/lsf_config_ref/lsf_envars_job_exec.html)
+
+**Usage:**
+
+diamond -p $LSB_DJOB_NUMPROC   #Runs diamond with the numbers of cores specified by `-n`.
 
 ### Submitting jobs with snakemake
 If you have complicated pipelines (or simple ones too) [snakemake](https://snakemake.readthedocs.io/en/stable/) is a very good option to help you organize and run them.  It can automatically submit your jobs to the cluster for you and can make handling multiple samples very easy.
