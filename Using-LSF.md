@@ -41,8 +41,8 @@ Jobs arrays are multiple jobs that are run in a single script. The script runs u
 #BSUB -n 12
 #BSUB -R "span[hosts=1]"
 #BSUB -W 00:10
-#BSUB -o test_%J.out
-#BSUB -e test_%J.err
+#BSUB -o test_%J-%I.out
+#BSUB -e test_%J-%I.err
 
 sleep 10
 echo $LSB_JOBINDEX >>job_indices.txt
@@ -53,6 +53,8 @@ You can use job arrays to run multiple input files through the same script by nu
 Indicate the array indices in square brackets:
 * "[1-10]" Runs numbers 1 to 10
 * "[1,2,4-10]" Runs numbers 1, 2, and 4 to 10
+
+The `%I` will be replaced with the array id in the output and error files.
 
 ### Variables
 
