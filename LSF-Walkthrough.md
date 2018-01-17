@@ -6,7 +6,7 @@ In this tutorial we'll go through the process of creating and submitting a simpl
 * Submit that script and monitor your submission in the queue with `bjobs`
 * Check the output and error log files to diagnose if your job ran correctly
 
-This tutorial assumes you are familar with navigating on the command line and can edit a file using a command line text editor such as `nano`
+This tutorial assumes you are familiar with navigating on the command line and can edit a file using a command line text editor such as `nano`
 
 
 ## Writing a script
@@ -38,7 +38,7 @@ Let's walk through these lines
 ```
 This is a line found in many executable scripts and it basically says to run your script using bash.  You'll never need to change this and it should always be the first line of your scrip.
 
-The next 6 lines are called bsub directives and are used to tell the scheduler software, `bsub` what resources you'll need.  All bsub directives start with `#BSUB` so bsub knows what they are.  Each of these directives can alternatively be provided at the command line but for the sake of reproduceability it is recommended that you put these inside you script. 
+The next 6 lines are called bsub directives and are used to tell the scheduler software, `bsub` what resources you'll need.  All bsub directives start with `#BSUB` so bsub knows what they are.  Each of these directives can alternatively be provided at the command line but for the sake of reproducibility it is recommended that you put these inside you script. 
 
 ```
 -J test_run
@@ -61,7 +61,7 @@ This says to run job on a single node. Most jobs will not be able to run on mult
 ```
 -W 01:00
 ```
-Walltime in HH:MM.  This is how long your job takes to run and affects scheduling so pay attention to this! Deciding how long to sepcificy is really an art and ususally requires trial and error.  A good rule of thumb if you have absolutely no idea how long something takes to run is to increase your best guess by an order of magnitude.  If you think it should take about 2 hours then start by setting the walltime to 12 hours.  If you run the same thing many times you can refine your walltime estimates to be more accurate.
+Walltime in HH:MM.  This is how long your job takes to run and affects scheduling so pay attention to this! Deciding how long to specify is really an art and usually requires trial and error.  A good rule of thumb if you have absolutely no idea how long something takes to run is to increase your best guess by an order of magnitude.  If you think it should take about 2 hours then start by setting the walltime to 12 hours.  If you run the same thing many times you can refine your walltime estimates to be more accurate.
 
 ```
 -o test_%J.out
