@@ -36,7 +36,7 @@ Let's walk through these lines
 ```
 #! /usr/bin/env bash
 ```
-This is a line found in many executable scripts and it basically says to run your script using bash.  You'll never need to change this and it should always be the first line of your scrip.
+This is a line found in many executable scripts and it basically says to run your script using bash.  You'll never need to change this and it should always be the first line of your script.
 
 The next 6 lines are called bsub directives and are used to tell the scheduler software, `bsub` what resources you'll need.  All bsub directives start with `#BSUB` so bsub knows what they are.  Each of these directives can alternatively be provided at the command line but for the sake of reproducibility it is recommended that you put these inside you script. 
 
