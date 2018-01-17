@@ -8,6 +8,14 @@ You'll only have to do this once.  Next time you can either use the client or yo
 
 Note that some browsers may complain about the site not being secure.  You can safely ignore this.  In Chrome click on `Advanced`.
 
+### Ubuntu specific instructions (assumes you have admin access, i.e. it's your machine)
+
+* Install the OpenVPN client `sudo apt-get install openvpn`
+* Point your browser to the vpn address as above and again, you can ignore the security warnings.
+* After you login, at the very bottom of the list of options, you see a link "Yourself (user-locked profile)". Click to download and save it, making sure to take note of where you save it to.
+* From the terminal type `sudo openvpn --config /path/to/client.ovpn`.  You'll see a bunch of messages flash by and it should end with something like "Initialization Sequence Completed".  Leave this terminal running and start a new terminal which you can now use to login.
+* Pro tip: add the line `alias vpn='sudo openvpn --config /path/to/client.ovpn'` to your `.bashrc` so you can just type `vpn` to start the vpn.
+
 ## Logging in 
 Once logged in to the vpn you can access the server via ssh using your provided credentials.  To do this you'll need to use the command line.  
 
