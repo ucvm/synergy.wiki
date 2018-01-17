@@ -40,10 +40,14 @@ This is a line found in many executable scripts and it basically says to run you
 
 The next 6 lines are called bsub directives and are used to tell the scheduler software, `bsub` what resources you'll need.  All bsub directives start with `#BSUB` so bsub knows what they are.  Each of these directives can alternatively be provided at the command line but for the sake of reproducibility it is recommended that you put these inside you script. 
 
+***
+
 ```
 -J test_run
 ```
 This is name of the job and is optional but pick something sensible
+
+***
 
 ```
 -n 1
@@ -54,20 +58,29 @@ If the software you are running is multithreaded and has an option for specifyin
 blast -num_threads $LSB_DJOBS_NUMPROC ...
 ```
 
+***
+
 ```
 -R "span[hosts=1]"
 ```
 This says to run job on a single node. Most jobs will not be able to run on multiple nodes unless you are using MPI, which you're not, so be sure to always include this.
+
+***
+
 ```
 -W 01:00
 ```
 Walltime in HH:MM.  This is how long your job takes to run and affects scheduling so pay attention to this! Deciding how long to specify is really an art and usually requires trial and error.  A good rule of thumb if you have absolutely no idea how long something takes to run is to increase your best guess by an order of magnitude.  If you think it should take about 2 hours then start by setting the walltime to 12 hours.  If you run the same thing many times you can refine your walltime estimates to be more accurate.
+
+***
 
 ```
 -o test_%J.out
 -e test_%J.err
 ```
 Normally when you run a command on the screen the output and error streams, called `stdout` and `stderr` respectively, are merged and printed out to your screen.  When your job is run on a compute node the `stdout` and `stderr` get redirected to files.  The two lines below allow you to specify names for these files.  By default they are created in your working directory.  The `%J` gets replaced with the job ID.
+
+***
 
 ```
 sleep 60
