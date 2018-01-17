@@ -43,4 +43,4 @@ Download a directory of result files from the server to your working directory:
 scp -r username@server.com:~/path/to/results/ .
 ```
 
-`rsync` is a very powerful tool most often used to syncronize two directories. There are plenty of tutorials online if you'd like more information on using both of these.
+`rsync` is a very powerful tool most often used to synchronize two directories. There are plenty of tutorials online if you'd like more information on using both of these.
