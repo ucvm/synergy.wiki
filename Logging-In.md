@@ -12,9 +12,12 @@ Note that some browsers may complain about the site not being secure.  You can s
 
 * Install the OpenVPN client `sudo apt-get install openvpn`
 * Point your browser to the vpn address as above and again, you can ignore the security warnings.
-* After you login, at the very bottom of the list of options, you see a link "Yourself (user-locked profile)". 
+* After you login, at the very bottom of the list of options, you see a link "Yourself (user-locked profile)".
+ 
 ![vpn-screenshot](https://github.com/ucvm/synergy/blob/master/vpn-screenshot.png)
+
 Click to download and save it, making sure to take note of where you save it to.
+
 * From the terminal type `sudo openvpn --config /path/to/client.ovpn`.  You'll see a bunch of messages flash by and it should end with something like "Initialization Sequence Completed".  Leave this terminal running and start a new terminal which you can now use to login.
 * Pro tip: add the line `alias vpn='sudo openvpn --config /path/to/client.ovpn'` to your `.bashrc` so you can just type `vpn` to start the vpn.
 
