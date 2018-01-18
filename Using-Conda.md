@@ -75,7 +75,7 @@ And now you're back in your root environment.  You see any environment you've cr
 
 ### Why does this work?
 
-Environments are completely independent - they can't see each other.  This allows you to resolve incompatible dependencies that are so common in bioinformatics tools.  The most common incompatibility you'll likely encounter is the Python 2/3 one and sometimes a Blast/Blast+ one.
+Environments are essentially independent.  This allows you to resolve incompatible dependencies that are so common in bioinformatics tools.  The most common incompatibility you'll likely encounter is Python 2/3 and sometimes Blast/Blast+.
 
 Environments are also useful for troubleshooting or trying out something experimental that you may later just want to delete.  You can get rid of old environments with `conda env remove -n [env]`. 
   
