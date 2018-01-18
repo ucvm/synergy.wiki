@@ -8,6 +8,7 @@ __Usage__
 The cluster is available to all members of the above institutes.  See the sidebar for login instructions and instructions for using the LSF batch job submission system.  If you use synergy there are a few important items that we ask our community to adhere to:
 1. Please don't run big jobs on the login node, which is to be used for file manipulation, writing scripts and other relatively small tasks.
 2. Most common bioinformatic tools can be installed with conda so with a few rare exceptions you are responsible for installing the programs you need. 
+3. The amount of disk space you have access to is dependent on your faculty/institute/PI.  All users are required to actively manage their disk space, removing files as necessary.  Avoid duplicating your files and use symlinks where you can.  Old project files should be removed for archiving.
 
 __Support__
 
