@@ -15,6 +15,7 @@ Resources are requested using the bsub parameters or using 'directives' which li
 #BSUB -n 12
 #BSUB -R "span[hosts=1]"
 #BSUB -R "rusage[mem=4500]"
+#BSUB -M 5000
 #BSUB -We 01:00
 #BSUB -W 02:00
 #BSUB -o test_%J.out
