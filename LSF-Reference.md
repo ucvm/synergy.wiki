@@ -45,7 +45,7 @@ Jobs arrays are multiple jobs that are run in a single script. The script runs u
 ```
 #! /usr/bin/env bash
 
-#BSUB -J test_synergy
+#BSUB -J "test_synergy[1-10]"
 #BSUB -n 12
 #BSUB -R "span[hosts=1]"
 #BSUB -R "rusage[mem=4500]"
