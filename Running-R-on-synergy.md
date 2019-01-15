@@ -5,7 +5,7 @@ Many of us learn how to use R interactively on our laptops, most often along wit
 
 The first thing to ingrain into your mind is that RStudio is not available on synergy because the point of a compute cluster is to run your jobs in batch and _not_ interactively.  But of course RStudio is not R (you know that, right?) so no problems :bowtie:
 
-Ok, so you can't use RStudio.  So don't panic, below is outlined a recommended workflow that will allow you to do much of your R-work in RStudio but push the heavy lifting to the cluster.
+Ok, so you can't use RStudio.  Don't panic, below is outlined a recommended workflow that will allow you to do much of your R-work in RStudio but push the heavy lifting to the cluster.
 
 
 
@@ -36,11 +36,7 @@ And be sure to save any output for further downstream analysis using the same `s
 
 _STRONGLY RECOMMENDED_: Debug your script locally with a small version of your data (if possible) to avoid debugging on cluster, which is much more time-consuming and difficult and can lead to much :rage:.  
 
-:exclamation:
-
-_Don't debug on the login node!  If something goes wrong or you accidentally use a ton of memory then it's better this happens on your laptop where it won't affect a dozen other users._ 
-
-:exclamation:
+:exclamation: _Don't debug on the login node!  If something goes wrong or you accidentally use a ton of memory then it's better this happens on your laptop where it won't affect a dozen other users._ :exclamation:
 
 Alright, once you've got a working version of your script you can copy it and any data needed over the cluster.  
 
@@ -98,7 +94,9 @@ You may have encountered one or more of these issues when doing your analysis.  
 
 So everything ran ok?  Alright, now you can copy any output files back to your local machine and finish up your analysis.  Load any output files and continue on.
 
-### Step 6:  Marvel at your newly acquired computing skills :fireworks:
+### Step 6:  Marvel at your newly acquired computing skills 
+
+🎆 🎊 🎉 🍰 🍸 🖥 
 
 
 
