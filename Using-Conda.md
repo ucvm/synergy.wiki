@@ -1,7 +1,7 @@
 You should be using conda!  It's amazing!  That's all.
 
 ## Step 1: Install Miniconda (do this only once)
-These are install instruction for linux (synergy) but you can install conda on Mac and Windows as well.  Full instructions are [here](https://conda.io/docs/install/quick.html#linux-miniconda-install).
+These are install instruction for linux (synergy) but you can install conda on Mac and Windows as well.  Full instructions are [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
 
 On synergy in your home directory download the installer script by typing: 
 ```
